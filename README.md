@@ -1,1 +1,1 @@
-Strawberry counter
+magnolia plant counter
